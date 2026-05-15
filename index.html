@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aura Estética — Servicios de belleza, productos premium y agenda de citas en línea." />
+  <title>Aura Estética</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <header class="navbar">
+    <nav class="nav container">
+      <a href="#inicio" class="nav__logo" aria-label="Aura Estética - inicio">
+        <i class="ti ti-sparkles nav__logo-icon" aria-hidden="true"></i>
+        Aura Estética
+      </a>
+
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#servicios"  class="nav__link">Servicios</a></li>
+        <li><a href="#productos"  class="nav__link">Productos</a></li>
+        <li><a href="#nosotras"   class="nav__link">Nosotras</a></li>
+        <li><a href="#contacto"   class="nav__link">Contacto</a></li>
+      </ul>
+
+      <a href="#agendar" class="btn btn--primary nav__cta">
+        <i class="ti ti-calendar-heart" aria-hidden="true"></i>
+        Agendar cita
+      </a>
+
+      <button class="nav__hamburger" id="hamburgerBtn"
+        aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======= HERO ======= -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg-blobs" aria-hidden="true">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+        <div class="blob blob--3"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__tag">
+            <i class="ti ti-award" aria-hidden="true"></i>
+            Estética premium en tu ciudad
+          </span>
+          <h1 class="hero__title">Donde tu belleza <em>florece</em></h1>
+          <p class="hero__desc">
+            Servicios de belleza personalizados, productos seleccionados y un equipo apasionado
+            que te hace sentir extraordinaria desde el primer momento.
+          </p>
+          <div class="hero__actions">
+            <a href="#agendar"   class="btn btn--primary btn--lg">Reservar mi cita</a>
+            <a href="#servicios" class="btn btn--ghost btn--lg">Ver servicios</a>
+          </div>
+
+          <div class="hero__pills" aria-label="Aspectos destacados">
+            <span class="pill"><i class="ti ti-star-filled" aria-hidden="true"></i> 4.9 calificación</span>
+            <span class="pill"><i class="ti ti-users"       aria-hidden="true"></i> +2 000 clientas</span>
+            <span class="pill"><i class="ti ti-clock"       aria-hidden="true"></i> Lun – Sáb 9 – 20 h</span>
+          </div>
+        </div>
+
+        <!-- Floating card -->
+        <div class="hero__card-wrap" aria-label="Última reseña destacada">
+          <div class="hero__visual">
+            <div class="visual__img-placeholder" aria-hidden="true">
+              <i class="ti ti-photo"></i>
+              <span>Foto del estudio</span>
+            </div>
+
+            <div class="review-card">
+              <div class="review-card__stars" aria-label="5 estrellas">
+                <i class="ti ti-star-filled" aria-hidden="true"></i>
+                <i class="ti ti-star-filled" aria-hidden="true"></i>
+                <i class="ti ti-star-filled" aria-hidden="true"></i>
+                <i class="ti ti-star-filled" aria-hidden="true"></i>
+                <i class="ti ti-star-filled" aria-hidden="true"></i>
+              </div>
+              <p class="review-card__text">"El mejor facial que he tenido. ¡Volveré pronto!"</p>
+              <p class="review-card__author">— Sofía M.</p>
+            </div>
+
+            <div class="promo-badge" aria-label="Promoción: 20% de descuento en primera visita">
+              <p class="promo-badge__pct">20%</p>
+              <p class="promo-badge__label">desc. primera visita</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SERVICIOS ======= -->
+    <section class="services" id="servicios" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Lo que hacemos</span>
+          <h2 class="section-title" id="services-heading">Nuestros servicios</h2>
+          <p class="section-sub">Cada tratamiento está diseñado para realzar tu belleza natural.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-sparkles" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Facial profundo</h3>
+            <p class="svc-card__desc">Limpieza, exfoliación e hidratación adaptadas a tu tipo de piel.</p>
+            <p class="svc-card__price">Desde <strong>$450</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-nail" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Manicure & Pedicure</h3>
+            <p class="svc-card__desc">Semipermanente, gel, acrílico o clásico. Diseños personalizados.</p>
+            <p class="svc-card__price">Desde <strong>$280</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-massage" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Masaje relajante</h3>
+            <p class="svc-card__desc">Técnicas suecas y de tejido profundo para aliviar tensión muscular.</p>
+            <p class="svc-card__price">Desde <strong>$520</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-eye" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Cejas & Pestañas</h3>
+            <p class="svc-card__desc">Diseño de cejas, laminado, lifting y extensiones de pestañas.</p>
+            <p class="svc-card__price">Desde <strong>$350</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-scissors" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Depilación</h3>
+            <p class="svc-card__desc">Cera caliente, hilo o láser. Resultados duraderos y sin irritación.</p>
+            <p class="svc-card__price">Desde <strong>$200</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+          <article class="svc-card">
+            <div class="svc-card__icon"><i class="ti ti-brush" aria-hidden="true"></i></div>
+            <h3 class="svc-card__title">Maquillaje</h3>
+            <p class="svc-card__desc">Maquillaje de noche, social o nupcial a cargo de nuestras artistas.</p>
+            <p class="svc-card__price">Desde <strong>$600</strong></p>
+            <a href="#agendar" class="svc-card__link">Agendar <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= PRODUCTOS ======= -->
+    <section class="products" id="productos" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tienda</span>
+          <h2 class="section-title" id="products-heading">Productos seleccionados</h2>
+          <p class="section-sub">Marcas premium que usamos en el estudio, disponibles para ti.</p>
+        </div>
+
+        <div class="products__grid">
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--rose" aria-hidden="true">
+              <i class="ti ti-droplet"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Hidratación</span>
+              <h3 class="product-card__name">Sérum vitamina C</h3>
+              <p class="product-card__brand">Lumière Paris</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$649</p>
+                <button class="btn btn--cart" aria-label="Agregar Sérum vitamina C al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--gold" aria-hidden="true">
+              <i class="ti ti-sun"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Solar</span>
+              <h3 class="product-card__name">Protector solar SPF 50+</h3>
+              <p class="product-card__brand">Helios Skin</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$420</p>
+                <button class="btn btn--cart" aria-label="Agregar Protector solar al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--nude" aria-hidden="true">
+              <i class="ti ti-plant"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Anti-edad</span>
+              <h3 class="product-card__name">Crema retinol noche</h3>
+              <p class="product-card__brand">Botanica Lab</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$890</p>
+                <button class="btn btn--cart" aria-label="Agregar Crema retinol al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--plum" aria-hidden="true">
+              <i class="ti ti-heart"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Labios</span>
+              <h3 class="product-card__name">Bálsamo nutritivo</h3>
+              <p class="product-card__brand">Rosé Beauty</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$189</p>
+                <button class="btn btn--cart" aria-label="Agregar Bálsamo nutritivo al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--mint" aria-hidden="true">
+              <i class="ti ti-leaf"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Limpieza</span>
+              <h3 class="product-card__name">Gel limpiador micelar</h3>
+              <p class="product-card__brand">Botanica Lab</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$310</p>
+                <button class="btn btn--cart" aria-label="Agregar Gel limpiador al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__img product-card__img--blush" aria-hidden="true">
+              <i class="ti ti-snowflake"></i>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">Hidratación</span>
+              <h3 class="product-card__name">Mascarilla de ácido hialurónico</h3>
+              <p class="product-card__brand">Lumière Paris</p>
+              <div class="product-card__footer">
+                <p class="product-card__price">$560</p>
+                <button class="btn btn--cart" aria-label="Agregar Mascarilla al carrito">
+                  <i class="ti ti-shopping-cart" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Cart toast -->
+        <div class="cart-toast" id="cartToast" role="status" aria-live="polite" hidden>
+          <i class="ti ti-circle-check" aria-hidden="true"></i>
+          <span id="cartToastMsg">Producto agregado</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= NOSOTRAS ======= -->
+    <section class="about" id="nosotras" aria-labelledby="about-heading">
+      <div class="container about__inner">
+        <div class="about__text">
+          <span class="section-tag">Nuestra historia</span>
+          <h2 class="section-title" id="about-heading">Más que una estética,<br/>una experiencia</h2>
+          <p class="about__desc">
+            Fundada en 2015, Aura Estética nació con la misión de hacer que cada persona
+            que cruce nuestra puerta se sienta especial. Nuestro equipo de profesionales
+            certificadas combina técnicas modernas con un trato cálido y personalizado.
+          </p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <p class="about__stat-n">9+</p>
+              <p class="about__stat-l">Años de experiencia</p>
+            </div>
+            <div class="about__stat">
+              <p class="about__stat-n">12</p>
+              <p class="about__stat-l">Especialistas</p>
+            </div>
+            <div class="about__stat">
+              <p class="about__stat-n">2k+</p>
+              <p class="about__stat-l">Clientas felices</p>
+            </div>
+          </div>
+        </div>
+        <div class="about__img-col" aria-hidden="true">
+          <div class="about__img-placeholder">
+            <i class="ti ti-photo"></i>
+            <span>Foto del equipo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= AGENDAR ======= -->
+    <section class="booking" id="agendar" aria-labelledby="booking-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reserva</span>
+          <h2 class="section-title" id="booking-heading">Agenda tu cita</h2>
+          <p class="section-sub">Sin filas ni esperas. Reserva en menos de 2 minutos.</p>
+        </div>
+
+        <div class="booking__inner">
+
+          <form class="booking-form" id="bookingForm" novalidate aria-label="Formulario de reserva">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="bkName">Nombre completo <span aria-hidden="true">*</span></label>
+                <input type="text" id="bkName" name="bkName" class="form-input"
+                  placeholder="Ej. Laura Díaz" required aria-required="true" aria-describedby="bkName-err" />
+                <span class="form-err" id="bkName-err" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="bkPhone">Teléfono <span aria-hidden="true">*</span></label>
+                <input type="tel" id="bkPhone" name="bkPhone" class="form-input"
+                  placeholder="Ej. 555 123 4567" required aria-required="true" aria-describedby="bkPhone-err" />
+                <span class="form-err" id="bkPhone-err" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="bkService">Servicio <span aria-hidden="true">*</span></label>
+              <select id="bkService" name="bkService" class="form-input form-select"
+                required aria-required="true" aria-describedby="bkService-err">
+                <option value="">Selecciona un servicio</option>
+                <option value="facial">Facial profundo</option>
+                <option value="manicure">Manicure & Pedicure</option>
+                <option value="masaje">Masaje relajante</option>
+                <option value="cejas">Cejas & Pestañas</option>
+                <option value="depilacion">Depilación</option>
+                <option value="maquillaje">Maquillaje</option>
+              </select>
+              <span class="form-err" id="bkService-err" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="bkDate">Fecha preferida <span aria-hidden="true">*</span></label>
+                <input type="date" id="bkDate" name="bkDate" class="form-input"
+                  required aria-required="true" aria-describedby="bkDate-err" />
+                <span class="form-err" id="bkDate-err" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="bkTime">Horario preferido</label>
+                <select id="bkTime" name="bkTime" class="form-input form-select">
+                  <option value="">Sin preferencia</option>
+                  <option value="09:00">09:00</option>
+                  <option value="11:00">11:00</option>
+                  <option value="13:00">13:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="17:00">17:00</option>
+                  <option value="19:00">19:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="bkNotes">Notas adicionales</label>
+              <textarea id="bkNotes" name="bkNotes" class="form-input form-textarea"
+                rows="3" placeholder="Alergias, preferencias, preguntas..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="ti ti-calendar-check" aria-hidden="true"></i>
+              Confirmar reserva
+            </button>
+          </form>
+
+          <!-- Success -->
+          <div class="booking-success" id="bookingSuccess" role="status" aria-live="polite" hidden>
+            <div class="booking-success__icon"><i class="ti ti-heart" aria-hidden="true"></i></div>
+            <h3>¡Cita reservada!</h3>
+            <p>Te contactaremos en menos de 24 h para confirmar tu horario. ¡Nos vemos pronto!</p>
+            <button class="btn btn--primary" id="bookingReset">Reservar otra cita</button>
+          </div>
+
+          <!-- Info lateral -->
+          <div class="booking-info" id="contacto">
+            <h3 class="booking-info__title">Información de contacto</h3>
+
+            <ul class="booking-info__list">
+              <li>
+                <i class="ti ti-map-pin" aria-hidden="true"></i>
+                <span>Av. de las Rosas 214, Col. Jardines, CDMX</span>
+              </li>
+              <li>
+                <i class="ti ti-phone" aria-hidden="true"></i>
+                <a href="tel:5551234567">555 123 4567</a>
+              </li>
+              <li>
+                <i class="ti ti-mail" aria-hidden="true"></i>
+                <a href="mailto:hola@auraestetica.mx">hola@auraestetica.mx</a>
+              </li>
+              <li>
+                <i class="ti ti-clock" aria-hidden="true"></i>
+                <span>Lun – Sáb: 9:00 – 20:00 h</span>
+              </li>
+            </ul>
+
+            <div class="booking-info__social">
+              <a href="#" class="social-btn" aria-label="Instagram de Aura Estética">
+                <i class="ti ti-brand-instagram" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-btn" aria-label="Facebook de Aura Estética">
+                <i class="ti ti-brand-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-btn" aria-label="TikTok de Aura Estética">
+                <i class="ti ti-brand-tiktok" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-btn" aria-label="WhatsApp de Aura Estética">
+                <i class="ti ti-brand-whatsapp" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="booking-info__note">
+              <i class="ti ti-info-circle" aria-hidden="true"></i>
+              <p>Primera visita con <strong>20% de descuento</strong>. Menciona este sitio al llegar.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="nav__logo footer__logo" aria-label="Aura Estética - inicio">
+          <i class="ti ti-sparkles" aria-hidden="true"></i>
+          Aura Estética
+        </a>
+        <p class="footer__tagline">Tu belleza, nuestra pasión.</p>
+      </div>
+      <nav class="footer__links" aria-label="Links del footer">
+        <a href="#servicios"  class="footer__link">Servicios</a>
+        <a href="#productos"  class="footer__link">Productos</a>
+        <a href="#nosotras"   class="footer__link">Nosotras</a>
+        <a href="#agendar"    class="footer__link">Agendar cita</a>
+        <a href="#"           class="footer__link">Aviso de privacidad</a>
+      </nav>
+      <p class="footer__copy">&copy; 2024 Aura Estética. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
